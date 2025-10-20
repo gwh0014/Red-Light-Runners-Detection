@@ -1,0 +1,29 @@
+{
+  "video_source": "rlrunners.mp4",
+  "light_model_path": "best.pt",
+  "line_pairs": [
+    {
+      "name": "s",
+      "entry": [
+        [
+          5,
+          668
+        ],
+        [
+          1549,
+          864
+        ]
+      ],
+      "exit": [
+        [
+          873,
+          598
+        ],
+        [
+          1324,
+          633
+        ]
+      ]
+    }
+  ]
+}

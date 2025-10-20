@@ -1,0 +1,20 @@
+# =================================================================
+# LISA Traffic Light Dataset Configuration File for YOLO
+# =================================================================
+
+
+path: "C:/Users/aubur/Documents/RLRDetection/LISA_YOLO_Dataset"
+
+# Directories for training and validation images (relative to the 'path' above)
+train: train/images
+val: val/images
+
+# Class names. 
+# IMPORTANT: This order MUST match the 'class_mapping' in your conversion script.
+names:
+  0: go
+  1: warning
+  2: stop
+  3: goLeft
+  4: stopLeft
+  5: warningLeft
